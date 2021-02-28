@@ -1,4 +1,4 @@
-# ## ขั้นตอนการติดตั้ง Jenkins
+# ขั้นตอนการติดตั้ง Jenkins
 1. ไปที่เว็บไซต์ https://www.jenkins.io/download/ และทำการ download
 2. ทำการติดตั้ง กด Next
 
@@ -35,7 +35,31 @@
 
 10. เข้าสู่หน้าเว็บ jenkins
 
-https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/Jenkins.PNG?raw=true
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/Jenkins.PNG?raw=true)
+
+# ทดสอบการ Pull Code จาก Github
+1. ทำการ download plugin "Github pull request builder"
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/pull1.PNG?raw=true)
+
+2. ทำการตั้งชื่อ project แล้วเลือก Freestyle Project
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/pull_dl.PNG?raw=true)
+
+3. ตั้งค่า Job ใน Jenkins โดยใน General ให้เลือก Github project และใส่ link repository ของตนเอง
+4. ใน Source Code Management เลือก Git แล้วกรอก url Github
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/pull_set.png?raw=true)
+
+5. Build trigger ให้เลือก Github pull request builder
+6. จากนั้นจะสามารถ pull code จาก Github ได้โดยการ build และได้ผลลัพธ์ ดังรูป
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/pull_output.png?raw=true)
+
+
+
+
+
 
 
 
