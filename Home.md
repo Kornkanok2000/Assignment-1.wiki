@@ -56,6 +56,40 @@
 
 ![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/pull_output.png?raw=true)
 
+# ทดสอบการรัน Python
+1. สร้าง new item และเลือก Pipeline กด OK 
+2. ทำการเลือก Pipeline แล้วทำการเขียน code เพื่อแสดงตัวอย่างการรัน
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/python_set.png?raw=true)
+
+3. ทำการ Build Now แล้วดูผลลัพธ์
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/python_output.png?raw=true)
+
+# ทดสอบการทำ Automate Test (Robotframework)
+1. ทำการdownload plugin "Robotframework"
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/robot1.PNG?raw=true)
+
+2. ทำการ new item แล้วตั้งชื่อ และเลือก Freestyle Project แล้วกด OK
+3. ไปที่ Source Code Management แล้วกรอก url github
+4. เลือกเมนู Build -> Add build step -> Execute Windows batch command แล้วพิมพ์คำสั่ง $ cd robotframework และ $ robot test.robot จากนั้นกด save
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/robot_set.png?raw=true)
+
+5. ทำการกด Build และดูผลลัพธ์
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/robot_Output.PNG?raw=true)
+
+6. ใน Workspace จะเห็นได้ว่ามีไฟล์ต่าง ๆ จาก Github และไฟล์ผลลัพธ์จากการรัน test.robot
+
+![](https://github.com/Kornkanok2000/Assignment-1/blob/main/image_jenkins/robot_Doc.PNG?raw=true)
+
+
+
+
+
+
 
 
 
