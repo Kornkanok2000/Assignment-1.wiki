@@ -1,9 +1,3 @@
-# ขั้นตอนการติดตั้ง Jenkins
-# ทดสอบการ Pull Code จาก Github
-# ทดสอบการรัน Python
-# ทดสอบการทำ Automate Test (Robotframework)
-
-***
 
 # ขั้นตอนการติดตั้ง Jenkins
 1. ไปที่เว็บไซต์ https://www.jenkins.io/download/ และทำการ download
